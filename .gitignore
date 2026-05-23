@@ -1,0 +1,21 @@
+# Python virtual environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Logs and session data
+logs/
+runs/
+
+# FAISS indexes and embeddings
+vectorstores/
+
+# Secrets
+.env
+
+# OS-specific and editor files
+.DS_Store
+*.swp
+.env
+env

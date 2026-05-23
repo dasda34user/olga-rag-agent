@@ -1,0 +1,8 @@
+langchain
+langchain-core
+langchain-community
+ollama
+tqdm
+requests
+beautifulsoup4
+json5
